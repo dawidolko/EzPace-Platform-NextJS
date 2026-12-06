@@ -16,6 +16,7 @@ export type Tresc = {
   sciezka: string;
   skipLink: string;
   nav: { plany: string; kalkulator: string; efekty: string; faq: string; cta: string };
+  support: { label: string; lead: string; install: string; newTab: string; hint: string; gh: string; bc: string };
   menu: { otworz: string; zamknij: string; etykieta: string; etykietaMobil: string };
   jezyk: { etykieta: string; drugi: string; drugiHref: string; drugiLang: string };
   hero: { nadtytul: string; tytul1: string; tytul2: string; opis: string; cta1: string; cta2: string };
@@ -38,6 +39,7 @@ const EN: Tresc = {
   sciezka: '/',
   skipLink: 'Skip to main content',
   nav: { plany: 'Plans', kalkulator: 'Calculator', efekty: 'Results', faq: 'FAQ', cta: 'Start training' },
+  support: { label: 'Support', lead: 'Like it? Support development', install: 'Install app', newTab: '(opens in a new tab)', hint: 'On iPhone or iPad, tap Share, then Add to Home Screen.', gh: 'monthly or one-time', bc: 'one-time tip in PLN' },
   menu: { otworz: 'Menu', zamknij: 'Close', etykieta: 'Main', etykietaMobil: 'Main (mobile)' },
   jezyk: { etykieta: 'Language', drugi: 'PL', drugiHref: '/pl/', drugiLang: 'pl' },
   hero: {
@@ -128,6 +130,7 @@ const PL: Tresc = {
   sciezka: '/pl/',
   skipLink: 'Przejdź do treści głównej',
   nav: { plany: 'Plany', kalkulator: 'Kalkulator', efekty: 'Efekty', faq: 'FAQ', cta: 'Zacznij trenować' },
+  support: { label: 'Wesprzyj', lead: 'Podoba Ci się? Wesprzyj rozwój', install: 'Zainstaluj aplikację', newTab: '(otwiera się w nowej karcie)', hint: 'Na iPhonie lub iPadzie stuknij Udostępnij, a potem „Do ekranu początkowego”.', gh: 'co miesiąc lub jednorazowo', bc: 'jednorazowo, BLIK lub kartą' },
   menu: { otworz: 'Menu', zamknij: 'Zamknij', etykieta: 'Główna', etykietaMobil: 'Główna (telefon)' },
   jezyk: { etykieta: 'Wersja językowa', drugi: 'EN', drugiHref: '/', drugiLang: 'en' },
   hero: {

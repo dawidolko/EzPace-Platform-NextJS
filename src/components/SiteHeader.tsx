@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import type { Tresc } from './tresc';
+import NavSupport, { NavSupportMenu } from './support/NavSupport';
 
 export function SiteHeader({ t }: { t: Tresc }) {
   const [otwarte, setOtwarte] = useState(false);
@@ -58,7 +59,10 @@ export function SiteHeader({ t }: { t: Tresc }) {
                 </a>
               </li>
             ))}
-            <li className="masthead__push">{jezyk}</li>
+            <li className="masthead__push">
+              <NavSupport text={t.support} />
+            </li>
+            <li>{jezyk}</li>
             <li>
               <a href="#kontakt" className="masthead__cell masthead__cta">
                 {t.nav.cta}
@@ -92,6 +96,7 @@ export function SiteHeader({ t }: { t: Tresc }) {
               </li>
             ))}
           </ul>
+          <NavSupportMenu text={t.support} />
         </nav>
       )}
     </header>

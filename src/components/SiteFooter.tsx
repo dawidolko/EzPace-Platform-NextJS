@@ -1,4 +1,5 @@
 import type { Tresc } from './tresc';
+import SupportLinks from './support/SupportLinks';
 
 export function SiteFooter({ t }: { t: Tresc }) {
   const rok = new Date().getFullYear();
@@ -30,6 +31,9 @@ export function SiteFooter({ t }: { t: Tresc }) {
           </ul>
         </div>
 
+        <div className="colophon__support">
+          <SupportLinks text={t.support} />
+        </div>
         <div className="colophon__legal">
           <p>© {rok} {t.stopka.prawa}</p>
           <p>

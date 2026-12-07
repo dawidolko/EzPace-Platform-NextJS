@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0ox37xzc36wbe.css","style"]
+:HL["/_next/static/chunks/0ooefe4a81xn9.css","style"]
+:HL["/_next/static/media/SofiaSansExtraCondensed_subset-s.p.0ni60a0ox-am9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"pl","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(pl)","h":48,"c":"$Q2"}]]
+0:{"b":"50DBYp5SlkNqCB49K4tJx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

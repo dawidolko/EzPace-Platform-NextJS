@@ -1,11 +1,47 @@
 # EzPace
 
-> EzPace is a demo running-coaching site by Dawid Olko: training plans counted back from a race date, a pace calculator with splits, and heart-rate zones. It is a static site in English and Polish.
+> EzPace is a demonstration project by Dawid Olko: a running plan builder that counts the weeks back from race day. It runs in the browser, in English and Polish. There is no coach, company or customer behind it, and nothing typed is sent anywhere. The content is general training information, not medical advice.
 
-## Pages
+## Pages in English
 
-- [Home (English)](https://ezpace.dawidolko.pl/): plans, pace calculator, how the coaching works, results and FAQ
-- [Home (Polish)](https://ezpace.dawidolko.pl/pl/): the same page in Polish
+- [Home](https://ezpace.dawidolko.pl/): Give a distance, a race date and one result. EzPace builds the running plan backwards from the finish, with paces, a calendar and race splits.
+- [Plan builder](https://ezpace.dawidolko.pl/plan/): Build a 5k, 10k, half or marathon plan from your race date and a recent result. Move sessions, see the load, print it or export it to your calendar.
+- [Race splits](https://ezpace.dawidolko.pl/race-splits/): Turn a finish time into pace, speed and the time at every kilometre or mile. Even or negative splits for 5k, 10k, half marathon and marathon, to print.
+- [Time predictor](https://ezpace.dawidolko.pl/race-time-predictor/): What is your 10k worth in a half marathon? Predict race times from one result with Peter Riegel’s formula, and read where the formula goes wrong.
+- [Training plans](https://ezpace.dawidolko.pl/training-plans/): Four running plans side by side: 5k, 10k, half marathon and marathon. How many weeks each takes, how far the long run goes and what a week looks like.
+- [5 km plan](https://ezpace.dawidolko.pl/training-plans/5k/): A 12 week 5k plan for a runner at about 25 minutes, four days a week: every week, the interval sessions and the paces. Set your own date and result.
+- [10 km plan](https://ezpace.dawidolko.pl/training-plans/10k/): A 14 week 10k plan for a runner at about 50 minutes, four days a week. Threshold runs, race pace repeats and long runs, week by week, with paces.
+- [Half marathon plan](https://ezpace.dawidolko.pl/training-plans/half-marathon/): A 16 week half marathon plan counted back from race day: four runs a week, long runs up to 19 km, a two week taper and every pace. Make it yours.
+- [Marathon plan](https://ezpace.dawidolko.pl/training-plans/marathon/): A 20 week marathon plan with five runs a week, a three week taper and long runs limited to three hours. See each week and build it for your own date.
+- [Guides](https://ezpace.dawidolko.pl/guides/): Four short guides behind the plan builder: planning back from race day, training paces, the length of the long run and the taper. With sources.
+- [How to make a running plan](https://ezpace.dawidolko.pl/guides/how-to-make-a-running-plan/): Start at the finish: fix race day, take away the taper, then the weeks at race pace. A worked example and how many weeks each distance needs.
+- [Training paces](https://ezpace.dawidolko.pl/guides/training-paces/): How easy, threshold, interval and race pace follow from one result by Riegel’s formula, worked through for a 50 minute 10k, and when not to trust them.
+- [How long is a long run](https://ezpace.dawidolko.pl/guides/how-long-is-a-long-run/): How far to run on the longest day of the week for a 5k, 10k, half or marathon, how fast to let it grow and why three hours is a sensible limit.
+- [How to taper](https://ezpace.dawidolko.pl/guides/how-to-taper/): What research says about the taper: how long, how much less running and what to leave alone. With the last three weeks of a marathon plan.
+- [About](https://ezpace.dawidolko.pl/about/): EzPace is a portfolio project by Dawid Olko. What works, what the plan assumes, where the formulas come from and what happens to what you type.
+
+## Pages in Polish
+
+- [Start](https://ezpace.dawidolko.pl/pl/): Podaj dystans, datę i wynik. EzPace układa plan biegowy wstecz od mety: tempa, kalendarz, międzyczasy i plik do kalendarza.
+- [Kreator planu](https://ezpace.dawidolko.pl/pl/kreator-planu/): Ułóż plan na 5 km, 10 km, półmaraton lub maraton z daty startu i wyniku. Przesuwaj treningi, sprawdź obciążenie, drukuj, dodaj do kalendarza.
+- [Międzyczasy](https://ezpace.dawidolko.pl/pl/miedzyczasy/): Zamień czas na mecie na tempo, prędkość i międzyczasy na każdym kilometrze. 5 km, 10 km, półmaraton i maraton, równo lub z szybszą końcówką.
+- [Kalkulator czasu](https://ezpace.dawidolko.pl/pl/kalkulator-czasu/): Ile wart jest Twój wynik na 10 km w półmaratonie? Przewidywany czas na innych dystansach ze wzoru Riegela i słowo o tym, kiedy wzór się myli.
+- [Plany treningowe](https://ezpace.dawidolko.pl/pl/plany-treningowe/): Cztery plany biegowe obok siebie: 5 km, 10 km, półmaraton i maraton. Ile trwają, jak długie jest wybieganie i jak wygląda tydzień.
+- [Plan na 5 km](https://ezpace.dawidolko.pl/pl/plany-treningowe/5-km/): Plan na 5 km na 12 tygodni dla osoby biegającej około 25 minut, cztery dni w tygodniu: tygodnie, interwały i tempa. Ustaw swoją datę i wynik.
+- [Plan na 10 km](https://ezpace.dawidolko.pl/pl/plany-treningowe/10-km/): Plan na 10 km na 14 tygodni dla osoby biegającej około 50 minut. Biegi progowe, odcinki w tempie startu i wybiegania, tydzień po tygodniu.
+- [Plan na półmaraton](https://ezpace.dawidolko.pl/pl/plany-treningowe/polmaraton/): Plan na półmaraton na 16 tygodni, liczony wstecz od startu: cztery biegi w tygodniu, wybiegania do 19 km, dwa tygodnie luzowania i tempa.
+- [Plan na maraton](https://ezpace.dawidolko.pl/pl/plany-treningowe/maraton/): Plan na maraton na 20 tygodni: pięć biegów w tygodniu, trzy tygodnie luzowania i wybiegania do trzech godzin. Zobacz tygodnie i ustaw swoją datę.
+- [Poradnik](https://ezpace.dawidolko.pl/pl/poradnik/): Cztery krótkie poradniki stojące za kreatorem: planowanie wstecz, tempa treningowe, długość wybiegania i luzowanie przed startem. Ze źródłami.
+- [Jak ułożyć plan biegowy](https://ezpace.dawidolko.pl/pl/poradnik/jak-ulozyc-plan-biegowy/): Zacznij od mety: ustal dzień startu, odejmij luzowanie, potem tygodnie w tempie startowym. Przykład i liczba tygodni na każdy dystans.
+- [Tempo treningowe](https://ezpace.dawidolko.pl/pl/poradnik/tempo-treningowe/): Jak z jednego wyniku i wzoru Riegela wychodzi tempo spokojne, progowe, interwałowe i startowe. Przykład dla 10 km w 50 minut i granice wzoru.
+- [Długie wybieganie](https://ezpace.dawidolko.pl/pl/poradnik/dlugie-wybieganie/): Ile kilometrów powinno mieć długie wybieganie przed 5 km, 10 km, półmaratonem i maratonem, jak szybko może rosnąć i skąd granica trzech godzin.
+- [Luzowanie przed startem](https://ezpace.dawidolko.pl/pl/poradnik/luzowanie-przed-startem/): Co badania mówią o taperingu: ile trwa, o ile mniej biegać i czego nie zmieniać. Z trzema ostatnimi tygodniami planu do maratonu.
+- [O projekcie](https://ezpace.dawidolko.pl/pl/o-projekcie/): EzPace to projekt do portfolio Dawida Olko. Co działa, co zakłada plan, skąd pochodzą wzory i co dzieje się z tym, co wpiszesz.
+
+## Methods
+
+- Race times and training paces: Riegel's formula, T2 = T1 × (D2 ÷ D1)^1.06 (P. S. Riegel, 1977 and 1981).
+- Load: minutes times effort on a scale of ten, the session-RPE method (C. Foster et al., 2001). The effort of each kind of session is an assumption of this project.
 
 ## Author
 

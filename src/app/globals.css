@@ -369,12 +369,12 @@ body {
 
 .start__title {
   font-family: var(--font-display);
-  font-size: calc(var(--row) * 1.16);
+  font-size: calc(var(--row) * 1.04);
   font-weight: 800;
   line-height: var(--row);
   text-transform: uppercase;
   text-wrap: balance;
-  translate: 0 calc(var(--row) * 0.075);
+  translate: 0 calc(var(--row) * 0.045);
 }
 
 .start__lede {

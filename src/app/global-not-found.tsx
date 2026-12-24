@@ -1,37 +1,37 @@
+/* The 404 page. It cannot know the language, so it offers both. */
 import type { Metadata } from 'next';
-import './globals.css';
-import { fontVariables } from './fonts';
-import { CONTENT_SECURITY_POLICY } from './csp';
+import { Root } from './root';
+import { Logo } from '@/components/layout/Logo';
+import { en } from '@/content/en';
+import { pl } from '@/content/pl';
+import { pathOf } from '@/lib/routes';
+
+export { viewport } from './root';
 
 export const metadata: Metadata = {
-  title: 'Page not found — EzPace',
-  description: 'This address does not exist on EzPace. Go back to the home page or open the Polish version of the site.',
+  title: 'Page not found | EzPace',
+  description: 'This address does not exist on EzPace.',
   robots: { index: false, follow: true },
-  referrer: 'strict-origin-when-cross-origin',
 };
 
 export default function GlobalNotFound() {
   return (
-    <html lang="en" className={fontVariables}>
-      <head>
-        <meta httpEquiv="Content-Security-Policy" content={CONTENT_SECURITY_POLICY} />
-        <script src="/a11y/a11y-panel.js" data-accent="#cc0055" defer></script>
-      </head>
-      <body>
-        <main id="main-content" className="lost">
-          <div className="bib">
-            <p className="bib__number">404</p>
-            <h1 className="bib__title">Page not found</h1>
-            <div className="bib__body">
-              <p>The address may be mistyped, or the page may have moved.</p>
-              <div className="lost__links">
-                <a href="/" className="cell cell--hot">Back to the home page</a>
-                <a href="/pl/" lang="pl" hrefLang="pl" className="cell cell--ink">Strona główna po polsku</a>
-              </div>
-            </div>
-          </div>
-        </main>
-      </body>
-    </html>
+    <Root locale="en">
+      <main id="main-content" className="lost">
+        <Logo />
+        <h1>{en.common.notFound}</h1>
+        <p>{en.common.notFoundText}</p>
+        <a className="button button--main button--big" href={pathOf('home', 'en')}>
+          {en.common.backHome}
+        </a>
+        <div lang="pl">
+          <h2>{pl.common.notFound}</h2>
+          <p>{pl.common.notFoundText}</p>
+          <a className="button button--line button--big" href={pathOf('home', 'pl')}>
+            {pl.common.backHome}
+          </a>
+        </div>
+      </main>
+    </Root>
   );
 }

@@ -2,13 +2,13 @@
   "id": "/pl/",
   "name": "EzPace",
   "short_name": "EzPace",
-  "description": "Plany biegowe liczone wstecz od daty startu, z kalkulatorem tempa.",
+  "description": "Plan biegowy liczony wstecz od dnia startu: tempa, kalendarz i międzyczasy.",
   "lang": "pl",
   "start_url": "/pl/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f3ebda",
-  "theme_color": "#f3ebda",
+  "background_color": "#1d3fd0",
+  "theme_color": "#1d3fd0",
   "icons": [
     {
       "src": "/icon-192.png",

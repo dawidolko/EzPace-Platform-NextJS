@@ -1,0 +1,76 @@
+/* Paper: the plan as one table, or the splits as a strip to cut out. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  :root,
+  :root[data-theme] {
+    --ground: #fff;
+    --surface: #fff;
+    --tint: #fff;
+    --ink: #000;
+    --soft: #333;
+    --line: #aaa;
+  }
+  .header,
+  .footer,
+  .crumbs,
+  .demo,
+  .skip,
+  .toast,
+  .a11yp,
+  .supb,
+  .planner,
+  .after-tool,
+  .tool__form,
+  .tool__out .facts,
+  body:has(.planner) .head,
+  body:has(.tool) .head > p {
+    display: none !important;
+  }
+  .tool {
+    display: block;
+  }
+  .split-print--two .splits,
+  .splits {
+    width: 90mm;
+    font-size: 10pt;
+  }
+  .splits :is(th, td) {
+    padding-block: 1.2mm;
+  }
+  .splits__finish > * {
+    background: none;
+    border-top: 2px solid #000;
+  }
+  .paper {
+    display: block;
+    color: #000;
+    font-size: 8.5pt;
+    line-height: 1.35;
+  }
+  .paper h2 {
+    font-size: 17pt;
+  }
+  .paper p {
+    margin: 1.5mm 0;
+  }
+  .paper table {
+    margin-top: 3mm;
+    font-size: 8pt;
+    table-layout: fixed;
+  }
+  .paper :is(th, td) {
+    padding: 1.2mm 1.5mm;
+    border: 1px solid #999;
+  }
+  .paper small {
+    display: block;
+    color: #333;
+    font-weight: 400;
+    font-size: 7pt;
+  }
+  .paper tr {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,118 @@
+/* Race splits and the time predictor: questions on the left, the table on the right. */
+.tool {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  gap: 40px 64px;
+  align-items: start;
+}
+.tool__form {
+  display: grid;
+  gap: 20px;
+}
+.tool__form > .field__note {
+  margin-top: -10px;
+}
+.tool__pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.tool__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tool__out {
+  min-width: 0;
+}
+.tool__out .facts {
+  margin-bottom: 24px;
+}
+.tool__out .facts dd {
+  font-size: 1.75rem;
+}
+.tool__out .facts dd small {
+  display: inline;
+  margin-left: 4px;
+}
+.splits :is(th, td) {
+  padding-block: 8px;
+}
+.splits td {
+  font-weight: 550;
+}
+.splits td:nth-child(2) {
+  font-weight: 700;
+}
+.splits__finish > * {
+  background: var(--volt);
+  border-bottom: 0;
+  color: #0c1440;
+  font-weight: 750 !important;
+}
+.splits__finish > :first-child {
+  padding-left: 12px;
+  border-radius: 6px 0 0 6px;
+}
+.splits__finish > :last-child {
+  border-radius: 0 6px 6px 0;
+}
+.splits__finish small {
+  margin-left: 8px;
+  font-weight: 500;
+}
+.curve {
+  padding-top: 8px;
+}
+.curve figcaption {
+  font-size: 0.9375rem;
+}
+.curve strong {
+  display: block;
+  font-weight: 700;
+}
+.curve svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+}
+.curve__line {
+  fill: none;
+  stroke: var(--link);
+  stroke-width: 4;
+}
+.curve circle {
+  fill: var(--ground);
+  stroke: var(--link);
+  stroke-width: 4;
+}
+.curve [data-own] circle {
+  fill: var(--volt);
+}
+.curve text {
+  fill: var(--ink);
+  font-weight: 700;
+  font-size: 22px;
+  text-anchor: middle;
+}
+.curve .curve__name {
+  fill: var(--soft);
+  font-weight: 500;
+  font-size: 20px;
+}
+@media (max-width: 859px) {
+  .tool {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 479px) {
+  .tool__pair {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .segments__item span {
+    padding-inline: 6px;
+    font-size: 0.875rem;
+  }
+}

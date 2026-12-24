@@ -1,0 +1,285 @@
+/* The hero on its cobalt ground. The track is the largest thing on the page. */
+.hero {
+  --link: #ffffff;
+  --accent: var(--volt);
+  --accent-press: #c5e00c;
+  --on-accent: #0c1440;
+  overflow: hidden;
+  background: var(--track);
+  color: #fff;
+}
+.hero__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px 72px;
+  align-items: start;
+  padding-top: 56px;
+}
+.hero__text p {
+  max-width: 50ch;
+  margin-top: 20px;
+  font-size: 1.125rem;
+}
+.hero__form {
+  display: grid;
+  gap: 16px;
+}
+.hero .field__label {
+  color: #fff;
+}
+.hero .field__fault {
+  color: #fff;
+}
+.hero .segments__row {
+  background: var(--track-deep);
+}
+.hero .segments__item input:not(:checked):hover + span {
+  background: rgb(255 255 255 / 12%);
+}
+.hero :is(.control, .popup) {
+  --surface: #ffffff;
+  --ink: #0c1440;
+  --soft: #47517a;
+  --tint: #e4ebfd;
+  --line: #d5dcf2;
+  --line-strong: #ffffff;
+  --link: #1d3fd0;
+  --accent: #1d3fd0;
+  --on-accent: #ffffff;
+}
+.hero .control:focus-visible {
+  outline-color: #fff;
+}
+.hero__scene {
+  position: relative;
+  margin-top: -72px;
+}
+.hero__track {
+  pointer-events: none;
+}
+.hero__track .bar {
+  pointer-events: auto;
+}
+.hero__track--wide {
+  margin-inline: -24px;
+}
+.hero__track--narrow {
+  display: none;
+}
+.board {
+  position: absolute;
+  top: 49%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 36%;
+  text-align: center;
+  line-height: 1.35;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.board strong {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.5rem, 5.6vw, 4.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+.hero__phases {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding-bottom: 32px;
+}
+.hero__phases > button:not(.icon-button) {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 12px 14px;
+  border: 0;
+  border-top: 3px solid rgb(255 255 255 / 45%);
+  background: none;
+  color: #fff;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-align: left;
+}
+.hero__phases > button:not(.icon-button):hover {
+  border-top-color: #fff;
+  background: rgb(255 255 255 / 8%);
+}
+.hero__phases > button[aria-pressed='true'] {
+  border-top-color: var(--volt);
+  background: rgb(255 255 255 / 12%);
+}
+.hero__phases strong {
+  display: block;
+  font-weight: 700;
+  font-size: 1.0625rem;
+}
+.hero__again {
+  position: absolute;
+  top: -56px;
+  right: var(--gutter);
+  color: #fff;
+}
+.hero__again:hover {
+  background: rgb(255 255 255 / 14%) !important;
+}
+
+.band {
+  padding-block: 88px 0;
+}
+.band--tint,
+.band--track {
+  margin-top: 88px;
+  padding-block: 72px;
+  background: var(--tint);
+}
+.band--track {
+  --link: #fff;
+  background: var(--track);
+  color: #fff;
+}
+.band__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px 72px;
+  align-items: end;
+  margin-bottom: 32px;
+}
+.band__head p,
+.band__two p {
+  max-width: 58ch;
+}
+.band__two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 40px 72px;
+  align-items: center;
+}
+.band__two--turned {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+}
+.band__two h2 {
+  margin-bottom: 16px;
+}
+.paces-from {
+  margin-bottom: 12px;
+  font-weight: 650;
+}
+.plans {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.plans a {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+.plans strong {
+  display: block;
+  font-family: var(--display);
+  font-weight: 750;
+  font-size: 1.375rem;
+  letter-spacing: -0.02em;
+}
+.plans span {
+  color: var(--soft);
+}
+.plans .shape {
+  height: 132px;
+  margin-top: 20px;
+  border-bottom: 3px solid var(--ink);
+}
+.plans a:hover strong {
+  color: var(--link);
+}
+.honest {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 48px;
+  margin-top: 28px;
+}
+.honest dt {
+  margin-bottom: 6px;
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+@media (max-width: 1099px) {
+  .hero__top {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 40px;
+  }
+  .hero__scene {
+    margin-top: -16px;
+  }
+  .plans {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 859px) {
+  .band {
+    padding-top: 64px;
+  }
+  .band--tint,
+  .band--track {
+    margin-top: 64px;
+    padding-block: 48px;
+  }
+  .band__head,
+  .band__two,
+  .band__two--turned,
+  .honest {
+    grid-template-columns: 1fr;
+  }
+  .band__two--turned > :first-child {
+    order: 2;
+  }
+}
+@media (max-width: 719px) {
+  .hero__top {
+    padding-top: 24px;
+  }
+  .hero__text p {
+    margin-top: 12px;
+    font-size: 1rem;
+  }
+  .hero__track--wide {
+    display: none;
+  }
+  .hero__track--narrow {
+    display: block;
+    margin-inline: -8px;
+  }
+  .board {
+    top: 51%;
+    width: 52%;
+    font-size: 0.875rem;
+  }
+  .board strong {
+    font-size: 2.5rem;
+  }
+  .hero__phases {
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 24px;
+  }
+  .hero__again {
+    top: -48px;
+  }
+}
+@media (max-width: 479px) {
+  .plans {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .plans .shape {
+    height: 96px;
+    margin-top: 12px;
+  }
+}

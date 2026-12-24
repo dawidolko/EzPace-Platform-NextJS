@@ -2,13 +2,13 @@
   "id": "/",
   "name": "EzPace",
   "short_name": "EzPace",
-  "description": "Race plans counted back from the race date, with a pace calculator.",
+  "description": "A running plan counted back from race day, with paces, a calendar and splits.",
   "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f3ebda",
-  "theme_color": "#f3ebda",
+  "background_color": "#1d3fd0",
+  "theme_color": "#1d3fd0",
   "icons": [
     {
       "src": "/icon-192.png",

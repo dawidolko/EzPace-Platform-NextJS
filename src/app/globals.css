@@ -29,7 +29,7 @@
   --gap: clamp(1rem, 2vw, 2rem);
   --row: 3rem;
   --head: 3.5rem;
-  --space: clamp(3.5rem, 8vw, 7rem);
+  --space: clamp(3rem, 5vw, 4.75rem);
 }
 
 @media (min-width: 40rem) {

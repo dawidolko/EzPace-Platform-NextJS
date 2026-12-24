@@ -4,7 +4,7 @@ import { fontVariables } from './fonts';
 import { CONTENT_SECURITY_POLICY } from './csp';
 
 export const metadata: Metadata = {
-  title: 'Page not found — EzPace',
+  title: 'Page not found | EzPace',
   description: 'This address does not exist on EzPace. Go back to the home page or open the Polish version of the site.',
   robots: { index: false, follow: true },
   referrer: 'strict-origin-when-cross-origin',

@@ -66,9 +66,9 @@ const EN: Tresc = {
   },
   kalkulator: {
     tytul: 'Pace calculator',
-    opis: 'Pick a distance and a target time — you get pace per kilometre, speed and the splits worth writing on a wristband.',
+    opis: 'Pick a distance and a target time and you get pace per kilometre, speed and the splits worth writing on a wristband.',
     dystans: 'Distance', cel: 'Target time', godziny: 'Hours', minuty: 'Minutes',
-    naZywo: 'The result updates as you type — there is no button to press.',
+    naZywo: 'The result updates as you type, there is no button to press.',
     tempo: 'Pace', predkosc: 'Speed', celWynik: 'Target', miedzyczasy: 'Splits',
     kilometr: 'Kilometre', czas: 'Time',
     podpis: 'Splits for {d} at {t} per kilometre',
@@ -85,10 +85,10 @@ const EN: Tresc = {
     ],
   },
   efekty: {
-    tytul: 'Results', opis: 'Three people, three different goals. The times are from the chip, not the watch.',
+    tytul: 'Results', opis: 'Three runners, three different goals. The people and the figures are made up for this portfolio project.',
     przed: 'Before', po: 'After',
     historie: [
-      { imie: 'Marta, 34', cel: 'First half marathon', przed: '—', po: '2:04:11',
+      { imie: 'Marta, 34', cel: 'First half marathon', przed: '–', po: '2:04:11',
         tekst: 'I started with a run-walk. What helped most was that the plan changed every week instead of staying the same through a bout of flu.' },
       { imie: 'Bartek, 41', cel: 'Marathon under 4 hours', przed: '4:18:02', po: '3:51:37',
         tekst: 'I ran a lot, but always at the same speed. Splitting the week into easy and hard sessions made more difference than adding mileage.' },
@@ -105,24 +105,24 @@ const EN: Tresc = {
   faq: {
     tytul: 'Frequently asked questions',
     pytania: [
-      { pytanie: 'Do I need a heart-rate watch?', odpowiedz: 'No. Without one we run the training by pace and perceived effort — the zones take longer to tune, but the plan works the same.' },
+      { pytanie: 'Do I need a heart-rate watch?', odpowiedz: 'No. Without one we run the training by pace and perceived effort; the zones take longer to tune, but the plan works the same.' },
       { pytanie: 'What if I miss a week?', odpowiedz: 'Write to me and the next week gets rewritten. The plan is not a checklist; it is a proposal that has to fit your calendar.' },
-      { pytanie: 'Does the plan include a diet?', odpowiedz: 'In the Marathon package — a fuelling strategy for the race itself and for long runs. We do not write full meal plans; that is a dietitian’s job.' },
+      { pytanie: 'Does the plan include a diet?', odpowiedz: 'In the Marathon package: a fuelling strategy for the race itself and for long runs. We do not write full meal plans; that is a dietitian’s job.' },
       { pytanie: 'How does contact with the coach work?', odpowiedz: 'Messages on working days, answered within 24 hours. The Marathon package adds a call every two weeks.' },
       { pytanie: 'Can I stop partway through?', odpowiedz: 'Yes. We refund the proportional share for the unused weeks, no questions asked.' },
     ],
   },
   kontakt: {
     tytul: 'Start with a conversation',
-    opis: 'Twenty minutes about your goal and your calendar. No commitment — if the plan does not make sense in your timeframe, I will say so plainly.',
+    opis: 'Twenty minutes about your goal and your calendar. No commitment: if the plan does not make sense in your timeframe, I will say so plainly.',
     cta: 'Write to the coach',
-    nota: 'This is a demonstration site — a portfolio project, not a working service.',
+    nota: 'This is a demonstration site, a portfolio project, not a working service.',
   },
   stopka: {
     opis: 'Running plans written for one goal and one calendar. No off-the-shelf templates.',
     serwis: 'Site', kontakt: 'Contact', odpowiedz: 'Answered within one working day',
-    miasto: 'Rzeszów, Poland — consultations online',
-    prawa: 'EzPace. Portfolio project — demonstration site.', autor: 'Built by',
+    miasto: 'Rzeszów, Poland, consultations online',
+    prawa: 'EzPace. Portfolio project, demonstration site.', autor: 'Built by',
   },
 };
 
@@ -157,9 +157,9 @@ const PL: Tresc = {
   },
   kalkulator: {
     tytul: 'Kalkulator tempa',
-    opis: 'Wybierz dystans i cel czasowy — dostaniesz tempo na kilometr, prędkość i międzyczasy, które warto zapisać na opasce.',
+    opis: 'Wybierz dystans i cel czasowy, a dostaniesz tempo na kilometr, prędkość i międzyczasy, które warto zapisać na opasce.',
     dystans: 'Dystans', cel: 'Cel czasowy', godziny: 'Godziny', minuty: 'Minuty',
-    naZywo: 'Wynik przelicza się na bieżąco — nie ma przycisku do klikania.',
+    naZywo: 'Wynik przelicza się na bieżąco, nie ma przycisku do klikania.',
     tempo: 'Tempo', predkosc: 'Prędkość', celWynik: 'Cel', miedzyczasy: 'Międzyczasy',
     kilometr: 'Kilometr', czas: 'Czas',
     podpis: 'Międzyczasy dla dystansu {d} przy tempie {t} na kilometr',
@@ -172,14 +172,14 @@ const PL: Tresc = {
     kroki: [
       { tytul: 'Rozmowa', opis: 'Dwadzieścia minut o tym, ile biegasz teraz, ile masz czasu w tygodniu i na kiedy jest cel. Bez tego plan jest zgadywaniem.' },
       { tytul: 'Plan', opis: 'Dostajesz kalendarz z jednostkami, tempem dla każdej z nich i zakresem tętna. Wszystko cofnięte od daty startu, nie doklejone do niej.' },
-      { tytul: 'Korekta', opis: 'Co tydzień przesyłasz dane z zegarka. Jeśli tempo nie wychodzi albo wypada Ci trening — plan na kolejny tydzień to uwzględnia.' },
+      { tytul: 'Korekta', opis: 'Co tydzień przesyłasz dane z zegarka. Jeśli tempo nie wychodzi albo wypada Ci trening, plan na kolejny tydzień to uwzględnia.' },
     ],
   },
   efekty: {
-    tytul: 'Efekty', opis: 'Trzy osoby, trzy różne cele. Czasy są z chipa, nie z zegarka.',
+    tytul: 'Efekty', opis: 'Trzy osoby, trzy różne cele. Osoby i liczby są wymyślone na potrzeby tego projektu portfolio.',
     przed: 'Przed', po: 'Po',
     historie: [
-      { imie: 'Marta, 34 lata', cel: 'Pierwszy półmaraton', przed: '—', po: '2:04:11',
+      { imie: 'Marta, 34 lata', cel: 'Pierwszy półmaraton', przed: '–', po: '2:04:11',
         tekst: 'Zaczynałam od truchtu przeplatanego marszem. Najbardziej pomogło to, że plan zmieniał się co tydzień, zamiast zostać taki sam mimo grypy.' },
       { imie: 'Bartek, 41 lat', cel: 'Maraton poniżej 4 godzin', przed: '4:18:02', po: '3:51:37',
         tekst: 'Biegałem dużo, ale zawsze tak samo szybko. Rozbicie tygodnia na wolne i mocne jednostki zrobiło różnicę większą niż zwiększenie kilometrażu.' },
@@ -196,24 +196,24 @@ const PL: Tresc = {
   faq: {
     tytul: 'Najczęstsze pytania',
     pytania: [
-      { pytanie: 'Czy muszę mieć zegarek z pomiarem tętna?', odpowiedz: 'Nie musisz. Bez niego prowadzimy trening po tempie i odczuwanym wysiłku — wolniej dostrajamy strefy, ale plan działa tak samo.' },
+      { pytanie: 'Czy muszę mieć zegarek z pomiarem tętna?', odpowiedz: 'Nie musisz. Bez niego prowadzimy trening po tempie i odczuwanym wysiłku. Wolniej dostrajamy strefy, ale plan działa tak samo.' },
       { pytanie: 'Co jeśli opuszczę tydzień treningów?', odpowiedz: 'Napisz, a kolejny tydzień dostaniesz przepisany. Plan nie jest listą do odhaczenia; jest propozycją, która ma się dopasować do Twojego kalendarza.' },
-      { pytanie: 'Czy plan obejmuje dietę?', odpowiedz: 'W pakiecie Maraton — strategię żywieniową na sam start i długie wybiegania. Pełnego jadłospisu nie układamy; to praca dla dietetyka.' },
+      { pytanie: 'Czy plan obejmuje dietę?', odpowiedz: 'W pakiecie Maraton: strategię żywieniową na sam start i długie wybiegania. Pełnego jadłospisu nie układamy; to praca dla dietetyka.' },
       { pytanie: 'Jak wygląda kontakt z trenerem?', odpowiedz: 'Wiadomości w dni robocze, odpowiedź do 24 godzin. W pakiecie Maraton dodatkowo rozmowa co dwa tygodnie.' },
       { pytanie: 'Czy mogę zrezygnować w trakcie?', odpowiedz: 'Tak. Zwracamy proporcjonalną część kwoty za niewykorzystane tygodnie, bez pytań o powód.' },
     ],
   },
   kontakt: {
     tytul: 'Zacznij od rozmowy',
-    opis: 'Dwadzieścia minut o Twoim celu i kalendarzu. Bez zobowiązania — jeśli plan nie ma sensu w Twoim terminie, powiem to wprost.',
+    opis: 'Dwadzieścia minut o Twoim celu i kalendarzu. Bez zobowiązania. Jeśli plan nie ma sensu w Twoim terminie, powiem to wprost.',
     cta: 'Napisz do trenera',
-    nota: 'To serwis demonstracyjny — projekt portfolio, nie działająca usługa.',
+    nota: 'To serwis demonstracyjny, projekt portfolio, nie działająca usługa.',
   },
   stopka: {
     opis: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Bez gotowych szablonów z internetu.',
     serwis: 'Serwis', kontakt: 'Kontakt', odpowiedz: 'Odpowiedź w jeden dzień roboczy',
-    miasto: 'Rzeszów, Polska — konsultacje online',
-    prawa: 'EzPace. Projekt portfolio — serwis demonstracyjny.', autor: 'Autor:',
+    miasto: 'Rzeszów, Polska, konsultacje online',
+    prawa: 'EzPace. Projekt portfolio, serwis demonstracyjny.', autor: 'Autor:',
   },
 };
 

@@ -12,9 +12,9 @@ const OG_ALT = 'EzPace: plany biegowe liczone wstecz od dnia startu';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ezpace.dawidolko.pl'),
-  title: { default: 'EzPace — plany biegowe i kalkulator tempa', template: '%s — EzPace' },
-  description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tetna i cotygodniowa korekta planu przez trenera.',
-  keywords: ['plan biegowy', 'trening biegowy', 'kalkulator tempa', 'przygotowanie do maratonu', 'strefy tetna'],
+  title: { default: 'Plany biegowe i kalkulator tempa | EzPace', template: '%s | EzPace' },
+  description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tętna i cotygodniowa korekta planu przez trenera.',
+  keywords: ['plan biegowy', 'trening biegowy', 'kalkulator tempa', 'przygotowanie do maratonu', 'strefy tętna'],
   authors: [{ name: 'Dawid Olko', url: 'https://dawidolko.pl' }],
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
   openGraph: {
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
     alternateLocale: 'en_GB',
     url: 'https://ezpace.dawidolko.pl/pl/',
     siteName: 'EzPace',
-    title: 'EzPace — plany biegowe i kalkulator tempa',
-    description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tetna i cotygodniowa korekta planu przez trenera.',
+    title: 'Plany biegowe i kalkulator tempa | EzPace',
+    description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tętna i cotygodniowa korekta planu przez trenera.',
     images: [{ url: 'https://ezpace.dawidolko.pl/og-image.png', width: 1200, height: 630, alt: OG_ALT }],
   },
-  twitter: { card: 'summary_large_image', title: 'EzPace — plany biegowe i kalkulator tempa', description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tetna i cotygodniowa korekta planu przez trenera.', images: ['https://ezpace.dawidolko.pl/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: 'Plany biegowe i kalkulator tempa | EzPace', description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tętna i cotygodniowa korekta planu przez trenera.', images: ['https://ezpace.dawidolko.pl/og-image.png'] },
   alternates: {
     canonical: 'https://ezpace.dawidolko.pl/pl/',
     languages: {
@@ -47,7 +47,7 @@ const daneStrukturalne = {
       '@type': 'WebSite',
       name: 'EzPace',
       url: 'https://ezpace.dawidolko.pl/pl/',
-      description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tetna i cotygodniowa korekta planu przez trenera.',
+      description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tętna i cotygodniowa korekta planu przez trenera.',
       inLanguage: 'pl',
       author: { '@type': 'Person', name: 'Dawid Olko', url: 'https://dawidolko.pl' },
     },
@@ -55,7 +55,7 @@ const daneStrukturalne = {
       '@type': 'Service',
       name: 'Trening biegowy',
       url: 'https://ezpace.dawidolko.pl/pl/',
-      description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tetna i cotygodniowa korekta planu przez trenera.',
+      description: 'Plany biegowe pisane pod jeden cel i jeden kalendarz. Kalkulator tempa, strefy tętna i cotygodniowa korekta planu przez trenera.',
       serviceType: 'Trening biegowy',
       areaServed: 'PL',
       provider: { '@type': 'Person', name: 'Dawid Olko', url: 'https://dawidolko.pl' },

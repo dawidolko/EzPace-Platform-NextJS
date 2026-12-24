@@ -12,7 +12,7 @@ const OG_ALT = 'EzPace: running plans counted back from race day';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ezpace.dawidolko.pl'),
-  title: { default: 'EzPace — running plans and a pace calculator', template: '%s — EzPace' },
+  title: { default: 'Running plans and a pace calculator | EzPace', template: '%s | EzPace' },
   description: 'Running plans written for one goal and one calendar. Pace calculator, heart-rate zones and a weekly correction from your own data.',
   keywords: ['running plan', 'running coach', 'pace calculator', 'marathon training', 'heart rate zones'],
   authors: [{ name: 'Dawid Olko', url: 'https://dawidolko.pl' }],
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
     alternateLocale: 'pl_PL',
     url: 'https://ezpace.dawidolko.pl/',
     siteName: 'EzPace',
-    title: 'EzPace — running plans and a pace calculator',
+    title: 'Running plans and a pace calculator | EzPace',
     description: 'Running plans written for one goal and one calendar. Pace calculator, heart-rate zones and a weekly correction from your own data.',
     images: [{ url: 'https://ezpace.dawidolko.pl/og-image.png', width: 1200, height: 630, alt: OG_ALT }],
   },
-  twitter: { card: 'summary_large_image', title: 'EzPace — running plans and a pace calculator', description: 'Running plans written for one goal and one calendar. Pace calculator, heart-rate zones and a weekly correction from your own data.', images: ['https://ezpace.dawidolko.pl/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: 'Running plans and a pace calculator | EzPace', description: 'Running plans written for one goal and one calendar. Pace calculator, heart-rate zones and a weekly correction from your own data.', images: ['https://ezpace.dawidolko.pl/og-image.png'] },
   alternates: {
     canonical: 'https://ezpace.dawidolko.pl/',
     languages: {

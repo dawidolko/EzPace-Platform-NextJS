@@ -1,44 +1,68 @@
-/* Support links in the footer, the header and the phone menu, in the colours of the site. */
-.sk-support {
-  --sk-fg: #ffffff;
-  --sk-muted: #ccd5f7;
-  --sk-bg: transparent;
-  --sk-bg-hover: #1b2668;
-  --sk-border: #7482c6;
-  --sk-accent: #ffffff;
-  --sk-focus: #ffffff;
-  --sk-radius: 8px;
-}
+/*
+ * Support block in the colophon, the masthead support cell and its drawer
+ * section, in the EzPace print look: square cells, ink rules, the hot accent.
+ */
+.sk-support,
 .nsup,
 .nsup-menu {
-  --nsup-fg: var(--ink);
-  --nsup-muted: var(--soft);
-  --nsup-bg: var(--surface);
-  --nsup-hover: var(--tint);
-  --nsup-border: var(--line);
-  --nsup-accent: var(--accent);
-  --nsup-focus: var(--link);
-  --nsup-radius: 12px;
+  --sk-fg: var(--color-paper);
+  --sk-muted: var(--color-paper);
+  --sk-bg: var(--color-ink);
+  --sk-bg-hover: #2a241d;
+  --sk-border: var(--color-paper);
+  --sk-accent: var(--color-hot);
+  --sk-focus: var(--color-paper);
+  --sk-radius: 0;
+  --nsup-fg: var(--color-ink);
+  --nsup-muted: var(--color-graphite);
+  --nsup-bg: var(--color-stock);
+  --nsup-hover: var(--color-paper);
+  --nsup-border: var(--color-ink);
+  --nsup-accent: var(--color-hot);
+  --nsup-radius: 0;
+  --nsup-pill-radius: 0;
 }
-.header .nsup .nsup__btn {
-  width: 40px;
-  padding: 0;
-  justify-content: center;
-  border-color: transparent;
-  border-radius: 8px;
+
+.colophon__support {
+  grid-column: 1 / -1;
 }
-.header .nsup .nsup__btn svg {
-  width: 18px;
-  height: 18px;
-  color: #e0225f;
+
+.masthead .nsup {
+  height: 100%;
 }
-.header .nsup .nsup__label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
+
+.masthead .nsup .nsup__btn {
+  height: 100%;
+  min-height: var(--head);
+  padding-inline: 1.125rem;
+  border: 0;
+  border-left: 1px solid var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.375rem;
 }
+
+.masthead .nsup .nsup__btn:hover,
+.masthead .nsup .nsup__btn[aria-expanded='true'] {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.masthead .nsup .nsup__panel {
+  top: 100%;
+  box-shadow: none;
+}
+
+.drawer .nsup-menu {
+  padding: 0.75rem var(--gutter) 1rem;
+  border-top-color: var(--color-ink);
+}
+
+.drawer .nsup-menu a {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
 
 .sk-support {
   display: flex;
@@ -88,10 +112,7 @@
   white-space: nowrap;
   box-shadow: none;
   cursor: pointer;
-  transition:
-    border-color 0.15s ease,
-    background-color 0.15s ease,
-    color 0.15s ease;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
 .sk-support .sk-btn:hover {
@@ -189,9 +210,7 @@ html[data-pwa='ios'] .sk-support .sk-install {
   text-transform: none;
   white-space: nowrap;
   cursor: pointer;
-  transition:
-    border-color 0.15s ease,
-    background-color 0.15s ease;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .nsup .nsup__btn:hover,
@@ -352,5 +371,15 @@ html[data-pwa='ios'] .sk-support .sk-install {
 @media (prefers-reduced-motion: reduce) {
   .nsup .nsup__btn {
     transition: none;
+  }
+}
+
+/*
+ * Until the colophon has side margins the page end clears the floating
+ * support and accessibility buttons in the bottom-left corner.
+ */
+@media (max-width: 1439px) {
+  .colophon {
+    padding-bottom: 136px;
   }
 }

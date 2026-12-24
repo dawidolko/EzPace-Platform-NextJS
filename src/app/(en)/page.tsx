@@ -1,9 +1,6 @@
-/* / */
-import { HomePage } from '@/components/pages/HomePage';
-import { metadataOf } from '@/lib/seo';
-
-export const metadata = metadataOf('home', 'en');
+import { TRESC } from '@/components/tresc';
+import { StronaGlowna } from '@/components/StronaGlowna';
 
 export default function Page() {
-  return <HomePage locale="en" />;
+  return <StronaGlowna t={TRESC['en']} />;
 }

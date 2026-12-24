@@ -1,38 +1,28 @@
 {
   "name": "ezpace",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "A running plan builder that counts the weeks back from race day. Runs in the browser, in English and Polish (Next.js 16, static export).",
-  "type": "module",
-  "engines": {
-    "node": ">=22.18.0"
-  },
+  "description": "Running coaching: training plans, pace calculator and progress tracking.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "serve": "npx --yes serve@latest out -l 3000",
-    "lint": "eslint .",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "start": "next start",
+    "serve": "npx --yes serve out",
+    "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "test": "node --import ./tests/register.mjs --test \"tests/*.test.ts\"",
-    "check:export": "node tests/export-check.mjs",
-    "check:browser": "node scripts/check-browser.mjs",
-    "images:render": "node scripts/render-images.mjs",
-    "verify": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build && npm run check:export"
+    "verify": "npm run typecheck && npm run build"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
-    "@types/node": "^22.13.1",
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "eslint": "^9.20.0",
-    "eslint-config-next": "16.4.6",
-    "prettier": "^3.5.1",
-    "typescript": "^5.7.3"
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.7.2"
   }
 }

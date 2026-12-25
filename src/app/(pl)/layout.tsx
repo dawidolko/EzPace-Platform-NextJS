@@ -8,7 +8,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 
 const t = TRESC['pl'];
 
-const OG_ALT = 'EzPace: plany biegowe liczone wstecz od dnia startu';
+const OG_ALT = 'Strona główna EzPace po angielsku: plan liczony wstecz od dnia startu, obok międzyczasy półmaratonu w dwie godziny';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ezpace.dawidolko.pl'),

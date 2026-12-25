@@ -8,7 +8,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 
 const t = TRESC['en'];
 
-const OG_ALT = 'EzPace: running plans counted back from race day';
+const OG_ALT = 'The home page of EzPace: a plan counted back from race day, beside the splits of a half marathon in two hours';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ezpace.dawidolko.pl'),

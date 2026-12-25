@@ -4,6 +4,13 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 2.0.2 (2026-12-25)
+
+Honest samples and tidier texts.
+
+- Sample results are marked as made up.
+- Titles and descriptions are tidied, and the comma of the headline no longer touches the line below.
+
 ## 2.0.1 (2026-12-24)
 
 This release describes EzPace as it is published now.

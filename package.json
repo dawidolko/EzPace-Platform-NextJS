@@ -1,6 +1,6 @@
 {
   "name": "ezpace",
-  "version": "1.0.0",
+  "version": "2.0.2",
   "private": true,
   "description": "Running coaching: training plans, pace calculator and progress tracking.",
   "scripts": {

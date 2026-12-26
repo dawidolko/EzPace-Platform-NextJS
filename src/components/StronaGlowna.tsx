@@ -1,3 +1,8 @@
+/* One page for both languages: `/` and `/pl/` differ only in `t`, so a layout change reaches both versions at
+   once.
+   countdown: The hero prints the calculator's default case, reversed: the sheet starts at the finish and
+   counts back to the start line, as the plans do.
+   The numbers carry information: these steps happen in this order. */
 import type { Tresc } from './tresc';
 import { KalkulatorTempa } from './KalkulatorTempa';
 import { computePace, formatKm, formatTime } from './pace';
@@ -5,18 +10,10 @@ import { computePace, formatKm, formatTime } from './pace';
 const HERO_DISTANCE_INDEX = 2;
 const HERO_TARGET_SECONDS = 2 * 3600;
 
-/*
- * One page for both languages: `/` and `/pl/` differ only in `t`, so a layout
- * change reaches both versions at once.
- */
 export function StronaGlowna({ t }: { t: Tresc }) {
   const example = t.kalkulator.dystanse[HERO_DISTANCE_INDEX];
   const result = computePace(example.km, HERO_TARGET_SECONDS);
 
-  /*
-   * The hero prints the calculator's default case, reversed: the sheet starts at
-   * the finish and counts back to the start line, as the plans do.
-   */
   const countdown = result ? [{ km: 0, time: 0 }, ...result.splits].reverse() : [];
 
   return (
@@ -116,7 +113,6 @@ export function StronaGlowna({ t }: { t: Tresc }) {
       <section aria-labelledby="jak-h" className="section">
         <div className="sheet climb">
           <h2 id="jak-h" className="display climb__title">{t.jak.tytul}</h2>
-          {/* The numbers carry information: these steps happen in this order. */}
           <ol className="climb__steps">
             {t.jak.kroki.map((k, i) => (
               <li key={k.tytul}>

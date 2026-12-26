@@ -1,3 +1,5 @@
+/* The pace calculator: distance and target time in, pace and split table out.
+   The result is announced to screen readers on every change of the inputs. */
 'use client';
 
 import { useMemo, useState } from 'react';
@@ -70,7 +72,6 @@ export function KalkulatorTempa({ t }: { t: Tresc }) {
         <p className="pacer__note">{t.kalkulator.naZywo}</p>
       </form>
 
-      {/* Announced to screen readers on every change of the inputs. */}
       <div aria-live="polite" className="pacer__output">
         {wynik ? (
           <>

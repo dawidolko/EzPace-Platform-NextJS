@@ -1,14 +1,26 @@
-@import 'tailwindcss';
+/* EzPace design system: a printed race-day sheet. Manila paper, ink and one hot riso pink. Structure comes from
+   ruled lines and table cells, never from rounded cards. The hero headline and the split rows share one rule
+   pitch (--row), so every line of type sits on the same ruling. Sofia Sans Extra Condensed carries headings
+   and all numerals, Source Serif 4 carries reading text.
+   .cell: Buttons are table cells: square, flush and full height. A hover swaps ink and ground, the way a
+   filled-in box reads on a printed form.
+   .masthead: Masthead: one row of ruled cells across the top of the sheet.
+   .start: Hero. The background ruling repeats every --row, and the title and the table rows use that same
+   pitch, so type and rules land together at any width.
+   .start__side::after: The finish row runs off the right edge of the sheet, like a tape.
+   .section__head: Plans ledger. Each plan is a full-bleed row led by its length in weeks.
+   .pacer: Pace calculator: a brighter sheet with a large dial and the split table.
+   .climb: How it works: three steps climbing to the right, like a course profile.
+   .results: Results: the sheet's left margin keeps the running totals, the right side lists the athletes as a
+   result sheet.
+   .answers: Questions: the heading stays in the margin while the list scrolls past it.
+   .entry: Race bib: the one framed object on the site, with four pin holes at the corners.
+   .colophon: Colophon: the one area set in reverse, closing the sheet.
+   .lost: Not-found page: a single bib on the sheet.
+   html.a11yp-font .start__title: The accessibility panel can swap everything to a wide fallback face. Display
+   sizes are tuned for a condensed cut, so they step down to keep the page within the viewport. */
 
-/*
- * EzPace design system: a printed race-day sheet.
- *
- * Manila paper, ink and one hot riso pink. Structure comes from ruled lines and
- * table cells, never from rounded cards. The hero headline and the split rows
- * share one rule pitch (--row), so every line of type sits on the same ruling.
- * Sofia Sans Extra Condensed carries headings and all numerals, Source Serif 4
- * carries reading text.
- */
+@import 'tailwindcss';
 
 @theme {
   --color-paper: #f3ebda;
@@ -96,9 +108,6 @@ body {
   top: 0.5rem;
 }
 
-/*
- * Layout primitives.
- */
 .sheet {
   width: 100%;
   max-width: 96rem;
@@ -139,10 +148,6 @@ body {
   line-height: 1.5;
 }
 
-/*
- * Buttons are table cells: square, flush and full height. A hover swaps ink and
- * ground, the way a filled-in box reads on a printed form.
- */
 .cell {
   display: inline-flex;
   align-items: center;
@@ -191,9 +196,6 @@ body {
   color: var(--color-ink);
 }
 
-/*
- * Masthead: one row of ruled cells across the top of the sheet.
- */
 .masthead {
   position: sticky;
   top: 0;
@@ -326,10 +328,6 @@ body {
   }
 }
 
-/*
- * Hero. The background ruling repeats every --row, and the title and the table
- * rows use that same pitch, so type and rules land together at any width.
- */
 .start {
   overflow-x: clip;
   border-bottom: 3px solid var(--color-ink);
@@ -482,7 +480,6 @@ body {
     grid-column: 8 / span 5;
   }
 
-  /* The finish row runs off the right edge of the sheet, like a tape. */
   .start__side::after {
     content: '';
     position: absolute;
@@ -532,9 +529,6 @@ body {
   }
 }
 
-/*
- * Plans ledger. Each plan is a full-bleed row led by its length in weeks.
- */
 .section__head {
   display: grid;
   gap: 1rem;
@@ -691,9 +685,6 @@ body {
   }
 }
 
-/*
- * Pace calculator: a brighter sheet with a large dial and the split table.
- */
 .pacer {
   padding-block: var(--space);
   border-block: 3px solid var(--color-ink);
@@ -940,9 +931,6 @@ body {
   }
 }
 
-/*
- * How it works: three steps climbing to the right, like a course profile.
- */
 .climb {
   display: grid;
   gap: 2rem;
@@ -1006,10 +994,6 @@ body {
   }
 }
 
-/*
- * Results: the sheet's left margin keeps the running totals, the right side lists
- * the athletes as a result sheet.
- */
 .results {
   display: grid;
   gap: 2.5rem;
@@ -1135,9 +1119,6 @@ body {
   }
 }
 
-/*
- * Questions: the heading stays in the margin while the list scrolls past it.
- */
 .answers {
   display: grid;
   gap: 2rem;
@@ -1225,9 +1206,6 @@ body {
   }
 }
 
-/*
- * Race bib: the one framed object on the site, with four pin holes at the corners.
- */
 .entry {
   padding-block: var(--space);
   border-top: 3px solid var(--color-ink);
@@ -1294,9 +1272,6 @@ body {
   }
 }
 
-/*
- * Colophon: the one area set in reverse, closing the sheet.
- */
 .colophon {
   background: var(--color-ink);
   color: var(--color-paper);
@@ -1383,9 +1358,6 @@ body {
   }
 }
 
-/*
- * Not-found page: a single bib on the sheet.
- */
 .lost {
   display: flex;
   align-items: center;
@@ -1404,11 +1376,6 @@ body {
   gap: 0.75rem;
 }
 
-/*
- * The accessibility panel can swap everything to a wide fallback face. Display
- * sizes are tuned for a condensed cut, so they step down to keep the page within
- * the viewport.
- */
 html.a11yp-font .start__title {
   font-size: calc(var(--row) * 0.56);
   line-height: 1.3;

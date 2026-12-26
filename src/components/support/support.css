@@ -1,6 +1,8 @@
 /*
  * Support block in the colophon, the masthead support cell and its drawer
  * section, in the EzPace print look: square cells, ink rules, the hot accent.
+ * @media (max-width: 1439px): Until the colophon has side margins the page end clears the floating support
+ * and accessibility buttons in the bottom-left corner.
  */
 .sk-support,
 .nsup,
@@ -374,10 +376,6 @@ html[data-pwa='ios'] .sk-support .sk-install {
   }
 }
 
-/*
- * Until the colophon has side margins the page end clears the floating
- * support and accessibility buttons in the bottom-left corner.
- */
 @media (max-width: 1439px) {
   .colophon {
     padding-bottom: 136px;

@@ -1,3 +1,7 @@
+/* The masthead with the navigation, the phone menu and the language link.
+   Escape closes the phone menu, so a keyboard user can back out without travelling to the toggle button.
+   jezyk: A plain link to the other route: it works without JavaScript and each language is indexed on its
+   own. */
 'use client';
 
 import { useEffect, useState } from 'react';
@@ -7,10 +11,6 @@ import NavSupport, { NavSupportMenu } from './support/NavSupport';
 export function SiteHeader({ t }: { t: Tresc }) {
   const [otwarte, setOtwarte] = useState(false);
 
-  /*
-   * Escape closes the phone menu, so a keyboard user can back out without
-   * travelling to the toggle button.
-   */
   useEffect(() => {
     if (!otwarte) return;
     const onKey = (e: KeyboardEvent) => {
@@ -27,10 +27,6 @@ export function SiteHeader({ t }: { t: Tresc }) {
     { href: '#faq', label: t.nav.faq },
   ];
 
-  /*
-   * A plain link to the other route: it works without JavaScript and each
-   * language is indexed on its own.
-   */
   const jezyk = (
     <a
       href={t.jezyk.drugiHref}

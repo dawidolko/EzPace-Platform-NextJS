@@ -1,4 +1,6 @@
-/* Seconds as "m:ss", or "h:mm:ss" once the value reaches an hour. */
+/* Seconds as "m:ss", or "h:mm:ss" once the value reaches an hour.
+   computePace: Splits land on whole kilometres plus the leftover distance. The final 0.0975 km of a half
+   marathon would otherwise report a finish several seconds early. */
 export function formatTime(seconds: number, withHours = false): string {
   const s = Math.max(0, Math.round(seconds));
   const h = Math.floor(s / 3600);
@@ -19,10 +21,6 @@ export type PaceResult = {
   speed: number;
 };
 
-/*
- * Splits land on whole kilometres plus the leftover distance. The final 0.0975 km
- * of a half marathon would otherwise report a finish several seconds early.
- */
 export function computePace(distanceKm: number, totalSeconds: number): PaceResult | null {
   if (totalSeconds <= 0) return null;
 
